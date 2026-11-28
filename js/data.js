@@ -18,7 +18,7 @@ window.PORTFOLIO_DATA = {
     m: '2026 · Tugas Akhir',
     d: 'Penelitian ini merancang model prediksi harga penutupan Bitcoin (H+1) menggunakan algoritma XGBoost Regressor dan Random Forest Regressor berbasis indikator teknikal RSI14 dan MA7 pada data historis Yahoo! Finance (658 data awal, 644 data bersih). Setelah melalui normalisasi MinMaxScaler, pembagian data 85:15, dan tuning parameter (RandomizedSearchCV + TimeSeriesSplit), XGBoost terbukti lebih akurat (MAPE 1,99%, MAE 2.327,81, RMSE 2.978,93, R² 0,4571) dengan MA7 sebagai fitur paling dominan (bobot 91,00% di XGBoost dan 98,24% di Random Forest). Model ini diimplementasikan ke dalam aplikasi web Streamlit yang memungkinkan pengguna mengunggah CSV, memeriksa kualitas data, melihat visualisasi perbandingan model serta feature importance, dan memperoleh proyeksi harga hari berikutnya.',
     tags: ['Python','Pandas','scikit-learn','XGBoost','Random Forest','Streamlit','Indikator Teknikal'],
-    imgs: ['assets/img/predik_1.png', 'assets/img/predik_6.png','assets/img/predik_3.png','assets/img/predik_4.png','assets/img/predik_4.png',]
+    imgs: ['assets/img/predik_1.png', 'assets/img/predik_2.png','assets/img/predik_6.png','assets/img/predik_4.png','assets/img/predik_4.png',]
   },
 
   // Pengalaman Kerja (y: [tahun_mulai, tahun_selesai], t: judul, o: tempat, d: deskripsi)
@@ -94,7 +94,7 @@ window.PORTFOLIO_DATA = {
       m: '2026 · Web App',
       d: 'Untuk mengatasi risiko keterlambatan proses pengadaan, sulitnya pelacakan dokumen, serta potensi selisih transaksi akibat pencatatan vendor, Purchase Order (PO), Goods Receipt (GR), dan Invoice yang masih terpisah, dibangun sebuah aplikasi web manajemen pengadaan terintegrasi yang mencakup pengelolaan data vendor dan katalog barang berkode otomatis, pembuatan serta unduh dokumen PO (PDF), hingga pencatatan penerimaan barang dan tagihan. Hasilnya, seluruh alur kerja pengadaan hingga verifikasi tagihan berjalan terpusat dan dilengkapi fitur Three-Way Matching yang otomatis membandingkan kuantitas serta harga antara PO, GR, dan Invoice untuk memastikan kesesuaian transaksi sekaligus memperbarui stok barang secara langsung.',
       tags: ['ReactJs', 'Laravel', 'Web','Antigravity','Procurement','Three Way Matching'],
-      imgs: ['assets/img/projek 31.mp4','assets/img/projek31.png','assets/img/projek32.png','assets/img/projek33.png','assets/img/projek34.png','assets/img/projek35.png']
+      imgs: ['assets/img/projek_31.mp4','assets/img/projek31.png','assets/img/projek32.png','assets/img/projek33.png','assets/img/projek34.png','assets/img/projek35.png']
     }
   ],
 
