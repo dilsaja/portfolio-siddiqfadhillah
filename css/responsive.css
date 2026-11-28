@@ -1,0 +1,258 @@
+/* ==========================================================================
+   RESPONSIVE.CSS — Media queries untuk layar kecil, touch, & reduced-motion
+   ========================================================================== */
+
+@media (max-width: 820px) {
+  section {
+    padding: 4rem 5vw;
+  }
+
+  .sh {
+    margin-bottom: 2.2rem;
+  }
+
+  .sh p {
+    text-align: left;
+    max-width: none;
+  }
+
+  .hero {
+    min-height: auto;
+    padding-top: 7.5rem;
+    padding-bottom: 3.5rem;
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .hero .stage {
+    max-width: 310px;
+    width: 100%;
+    margin: 1.5rem auto 1.2rem;
+    order: -1;
+  }
+
+  .infocard {
+    right: -4%;
+    bottom: -10%;
+    width: min(230px, 84%);
+    padding: .85rem 1rem;
+  }
+
+  .last {
+    grid-template-columns: 1fr;
+    gap: 2.2rem;
+  }
+
+  .edu-card-stack {
+    max-width: 380px;
+    margin: 0 auto;
+    min-height: 400px;
+  }
+
+  .edu-stack-wrap {
+    min-height: 360px;
+  }
+
+  .thesis-wrap {
+    margin-top: 1.8rem;
+  }
+
+  .thesis-card {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .thesis-thumb {
+    aspect-ratio: 16 / 9;
+    padding: 0.65rem 0.85rem;
+  }
+
+  .thesis-body {
+    padding: 1.15rem 1.15rem 1.25rem;
+  }
+
+  .thesis-thumb img {
+    max-height: 100%;
+  }
+
+  .mail {
+    font-size: clamp(0.85rem, 4.2vw, 1.15rem);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  #imgdlg {
+    width: 94vw;
+    padding: .85rem;
+  }
+
+  #imgview {
+    max-height: 68dvh;
+  }
+
+  .imgdlg-nav {
+    width: 38px;
+    height: 38px;
+    font-size: 1.3rem;
+  }
+
+  .thesis-body {
+    padding: 1.25rem 1.3rem 1.4rem;
+  }
+
+  .tl {
+    grid-template-columns: 1fr;
+    gap: 1.8rem;
+  }
+
+  .yp {
+    top: 64px;
+    z-index: 3;
+    background: rgba(243, 239, 230, .94);
+    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(8px);
+    padding: .6rem 0;
+  }
+
+  .big {
+    font-size: 2.2rem;
+    margin-bottom: .4rem;
+  }
+
+  .rail {
+    position: static;
+    flex-direction: row;
+    border: 0;
+    overflow-x: auto;
+    scrollbar-width: none;
+    gap: .25rem;
+  }
+
+  .rail::-webkit-scrollbar {
+    display: none;
+  }
+
+  .rail::after {
+    display: none;
+  }
+
+  .rail button {
+    border: 0;
+    border-bottom: 2px solid transparent;
+    margin: 0;
+    padding: .5rem .85rem;
+    min-height: 40px;
+  }
+
+  .rail button.on {
+    border-color: var(--accent);
+    font-size: 1.15rem;
+  }
+
+  .dock {
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .dock::-webkit-scrollbar {
+    display: none;
+  }
+
+  .dock a {
+    font-size: .84rem;
+    padding: .55rem .85rem;
+    min-height: 38px;
+  }
+
+  .flow {
+    height: 320px;
+  }
+
+  .card {
+    height: 290px;
+  }
+
+  .card .tx {
+    padding: .9rem 1rem 1.05rem;
+  }
+
+  .card .hint {
+    display: none;
+  }
+
+  .nfw {
+    margin: 0 -5vw;
+  }
+
+  .nft {
+    padding: 1.5rem 5vw 2.2rem;
+  }
+
+  .cc {
+    grid-template-columns: 1fr;
+    border-radius: 22px;
+  }
+
+  dialog {
+    max-height: 90dvh;
+    overflow-y: auto;
+  }
+
+  .pm, .cm {
+    grid-template-columns: 1fr;
+    padding: 1rem;
+    gap: 1.1rem;
+  }
+
+  .pm-gal {
+    max-height: 250px;
+  }
+
+  .pm.pm-horiz .pm-gal {
+    max-height: none;
+  }
+
+  .pm.pm-horiz .gal-item {
+    flex: 0 0 88%;
+  }
+
+  #cmi.is-multi {
+    max-height: 50dvh;
+  }
+
+  #cmi.is-single img,
+  #cmi.is-single canvas.cert-canvas {
+    max-height: 48dvh;
+  }
+
+  .dc, .cmt {
+    padding: 0;
+  }
+}
+
+@media (hover: none) {
+  .nfa {
+    display: none;
+  }
+
+  .glow {
+    display: none;
+  }
+
+  .flow-seg::after {
+    display: none;
+  }
+
+  .thesis-hover-badge {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
